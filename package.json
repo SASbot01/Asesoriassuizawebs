@@ -1,0 +1,23 @@
+{
+  "name": "asesorias-suiza-webs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Webs / funnels de Asesoría Suiza (Swiss Consulting) — Portillo & Lukas. Cada web en su propia carpeta bajo src/webs.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.400.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
